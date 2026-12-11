@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/cobeometri/GrandNewImage/HEAD/grandpvp/codev_c
 
 - Ảnh PNG/JPG nén sang **WebP** (chất lượng 90; icon nhỏ thử thêm WebP lossless, lấy bản nhẹ hơn). Âm MP3/WAV nén sang **OGG Vorbis** (q3 ≈ 112 kbps). Chỉ đổi định dạng khi file mới nhẹ hơn ít nhất 10%, còn lại giữ nguyên bản.
 - `codev_core/web/inventory/images/` giữ nguyên đuôi vì tên ảnh nằm trong dữ liệu vật phẩm (`items.json`, công cụ GM).
+- Cũng giữ nguyên đuôi khi tên file đi qua cấu hình/máy khách: `drugs/images`, `fireworks/sounds`, `codem/sounds`, `hustle/sounds`, `gangwar/assets`. Ngược lại `dealer/assets/logo` đổi **hết** sang WebP (tên trong DB vẫn `.png`, giao diện đổi lúc hiển thị).
 - Font, SVG, JS, CSS, HTML vẫn nằm trong resource — kho này chỉ chứa ảnh, âm thanh, video, model 3D.
 - File mà native game đọc thẳng từ resource (`CreateRuntimeTextureFromImage`, `LoadResourceFile`) không chuyển lên đây.
 
@@ -40,3 +41,7 @@ Làm trong resource `codev_core`:
 | `casino/` | Slot, lá bài, vòng quay, đua ngựa, âm thanh |
 | `fishing/` | Model 3D cá, cần, máy câu, vỏ ốc; texture thớt |
 | `modes/` | Ảnh và âm của các chế độ chơi (Nhà Ma, Lô tô, Tank War, Skyfall, Khu Vui Chơi, CS, PUBG, Gun Game…) |
+| `dealer/` | Cửa hàng xe PDM: icon, ảnh nền, logo hãng (82) |
+| `mechanic/` | Xưởng độ: giao diện theo màu, âm thanh |
+| `fair/`, `butcher/`, `slaughterhouse/`, `hustle/`, `tuning/`, `weaponskin/`, `pvp/` | Khu hội chợ, lò mổ, phi vụ, độ xe, xưởng skin súng, bảng PvP |
+| `codem/`, `images/`, `chat/`, `bank/`, `banking/`, `multichar/`, … | Khung HUD codem, VIP, chat, ngân hàng, chọn nhân vật và các app nhỏ còn lại |
