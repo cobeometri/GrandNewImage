@@ -21,6 +21,8 @@ https://raw.githubusercontent.com/cobeometri/GrandNewImage/HEAD/grandpvp/codev_c
 - Font, SVG, JS, CSS, HTML vẫn nằm trong resource — kho này chỉ chứa ảnh, âm thanh, video, model 3D.
 - File mà native game đọc thẳng từ resource (`CreateRuntimeTextureFromImage`, `LoadResourceFile`) không chuyển lên đây.
 
+- `codev_core/web-src/` là mã nguồn giao diện build bằng esbuild (điện thoại, bảng PvP): file gốc vẫn nằm trong resource, `build/cdn-assets.mjs` đổi mọi `import` ảnh/âm thành link kho lúc build nên `dist/` không còn chứa media.
+
 ## Thêm hoặc thay file — không sửa tay trong kho này
 
 Làm trong resource `codev_core`:
@@ -45,3 +47,4 @@ Làm trong resource `codev_core`:
 | `mechanic/` | Xưởng độ: giao diện theo màu, âm thanh |
 | `fair/`, `butcher/`, `slaughterhouse/`, `hustle/`, `tuning/`, `weaponskin/`, `pvp/` | Khu hội chợ, lò mổ, phi vụ, độ xe, xưởng skin súng, bảng PvP |
 | `codem/`, `images/`, `chat/`, `bank/`, `banking/`, `multichar/`, … | Khung HUD codem, VIP, chat, ngân hàng, chọn nhân vật và các app nhỏ còn lại |
+| `web-src/phone/`, `web-src/pvp/` | Ảnh/âm điện thoại (hình nền, icon, casino, TikTok…) và bảng PvP — dùng qua bản build `dist/web/phone`, `dist/web/pvp` |
